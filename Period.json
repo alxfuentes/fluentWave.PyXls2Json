@@ -1,0 +1,122 @@
+[
+  {
+    "PeriodId":1,
+    "PeriodCode":"2027-GL_POSTING-01",
+    "PeriodName":"General Ledger Posting Periods 1",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-01T00:00:00.000",
+    "EndDate":"2027-01-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":2,
+    "PeriodCode":"2027-GL_POSTING-02",
+    "PeriodName":"General Ledger Posting Periods 2",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-02T00:00:00.000",
+    "EndDate":"2027-02-28T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":3,
+    "PeriodCode":"2027-GL_POSTING-03",
+    "PeriodName":"General Ledger Posting Periods 3",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-03T00:00:00.000",
+    "EndDate":"2027-03-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":4,
+    "PeriodCode":"2027-GL_POSTING-04",
+    "PeriodName":"General Ledger Posting Periods 4",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-04T00:00:00.000",
+    "EndDate":"2027-04-30T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":5,
+    "PeriodCode":"2027-GL_POSTING-05",
+    "PeriodName":"General Ledger Posting Periods 5",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-05T00:00:00.000",
+    "EndDate":"2027-05-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":6,
+    "PeriodCode":"2027-GL_POSTING-06",
+    "PeriodName":"General Ledger Posting Periods 6",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-06T00:00:00.000",
+    "EndDate":"2027-06-30T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":7,
+    "PeriodCode":"2027-GL_POSTING-07",
+    "PeriodName":"General Ledger Posting Periods 7",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-07T00:00:00.000",
+    "EndDate":"2027-07-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":8,
+    "PeriodCode":"2027-GL_POSTING-08",
+    "PeriodName":"General Ledger Posting Periods 8",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-08T00:00:00.000",
+    "EndDate":"2027-08-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":9,
+    "PeriodCode":"2027-GL_POSTING-09",
+    "PeriodName":"General Ledger Posting Periods 9",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-09T00:00:00.000",
+    "EndDate":"2027-09-30T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":10,
+    "PeriodCode":"2027-GL_POSTING-10",
+    "PeriodName":"General Ledger Posting Periods 10",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-10T00:00:00.000",
+    "EndDate":"2027-10-31T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":11,
+    "PeriodCode":"2027-GL_POSTING-11",
+    "PeriodName":"General Ledger Posting Periods 11",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-11T00:00:00.000",
+    "EndDate":"2027-11-30T00:00:00.000",
+    "Status":"Open"
+  },
+  {
+    "PeriodId":12,
+    "PeriodCode":"2027-GL_POSTING-12",
+    "PeriodName":"General Ledger Posting Periods 12",
+    "PeriodTypeCode":"GL_POSTING",
+    "FiscalYearId":3,
+    "StartDate":"2027-01-12T00:00:00.000",
+    "EndDate":"2027-12-31T00:00:00.000",
+    "Status":"Open"
+  }
+]
